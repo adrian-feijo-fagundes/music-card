@@ -13,21 +13,21 @@ function App() {
         artista="Artic Monkeys" 
         album="Favourite Worst Nightmare" 
         ano="2007" 
-        imagem="./src/assets/album-2.webp"
+        imagem="./src/assets/505.jpeg"
         />
       <MusicCard 
         musica="Do I wanna know" 
         artista="Artic Monkeys" 
         album="AM" 
         ano="2013" 
-        imagem="./src/assets/album-5.webp"
+        imagem="./src/assets/am.jpeg"
         />
       <MusicCard 
         musica="Arabella" 
         artista="Artic Monkeys" 
         album="AM" 
         ano="2013" 
-        imagem="./src/assets/album-5.webp"
+        imagem="./src/assets/am.jpeg"
         />
     </main>
     </>
